@@ -83,17 +83,17 @@ class _GuessAppState extends State<GuessApp> {
                             child: Padding(
                               padding: const EdgeInsets.symmetric(
                                 horizontal: 12,
-                                
                               ),
                               child: TextField(
                                 controller: TextEditingController(),
                                 keyboardType: TextInputType.number,
                                 decoration: const InputDecoration(
                                   hintText: 'Enter your guess',
-                                  border: InputBorder.none
+                                  border: InputBorder.none,
                                 ),
                               ),
-                              ))
+                            ),
+                          ),
                         ],
                       ),
                     ),
